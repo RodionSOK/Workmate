@@ -2,6 +2,7 @@
 
 CLI-инструмент для анализа рейтинга брендов по CSV-файлам.
 
+
 ## Как запустить проект
 
 1. Установите Poetry: https://python-poetry.org/docs/#installation
@@ -9,16 +10,6 @@ CLI-инструмент для анализа рейтинга брендов �
 	```bash
 	poetry install
 	```
-
-## Пример запуска
-
-```bash
-poetry run python src/main.py --files sample_data/products1.csv sample_data/products2.csv --report average-rating
-```
-
-# Brand Reports
-
-CLI-инструмент для анализа рейтинга брендов по CSV-файлам.
 
 ## Пример запуска
 
